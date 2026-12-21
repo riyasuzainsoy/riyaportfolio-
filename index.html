@@ -1,0 +1,1469 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Riya Soy — Web Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Modern dark-mode web developer portfolio of Riya Soy built with pure HTML and CSS, showcasing Python, Django, MySQL, C++, HTML, and CSS skills and the Cake Take, Books, and Movie Django projects."
+    />
+    <meta property="og:title" content="Riya Suzain Soy — Web Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="Explore Django projects including Cake Take, Books, and Movie alongside Python, MySQL, HTML, CSS, and C++ development work."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=DM+Sans:opsz,wght@9..40,400..600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Pure CSS Mobile Menu Toggle -->
+    <input type="checkbox" id="menu-toggle" class="menu-checkbox" aria-label="Toggle navigation menu" />
+
+    <!-- ===================================================================
+         1. STICKY HEADER
+         =================================================================== -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand">
+          <span class="brand-mark" aria-hidden="true">R</span>
+          <span class="brand-text">Riya Suzain Soy</span>
+        </a>
+
+        <nav class="nav-desktop" aria-label="Primary navigation">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <a href="#contact" class="btn-outline header-cta">
+          Let&apos;s Talk
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14"></path>
+            <path d="m12 5 7 7-7 7"></path>
+          </svg>
+        </a>
+
+        <label for="menu-toggle" class="menu-toggle" aria-label="Open or close menu">
+          <svg class="icon-md icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" x2="20" y1="7" y2="7"></line>
+            <line x1="4" x2="20" y1="12" y2="12"></line>
+            <line x1="4" x2="20" y1="17" y2="17"></line>
+          </svg>
+          <svg class="icon-md icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </label>
+      </div>
+
+      <!-- Pure CSS Mobile Drawer -->
+      <nav class="nav-mobile" aria-label="Mobile navigation">
+        <div class="nav-mobile-inner">
+          <div class="nav-mobile-links">
+            <a href="#home" class="nav-mobile-link">Home</a>
+            <a href="#about" class="nav-mobile-link">About</a>
+            <a href="#skills" class="nav-mobile-link">Skills</a>
+            <a href="#projects" class="nav-mobile-link">Projects</a>
+            <a href="#contact" class="nav-mobile-link">Contact</a>
+            <a href="#contact" class="btn-violet">Let&apos;s Talk &rarr;</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- =================================================================
+           2. HERO SECTION
+           ================================================================= -->
+      <section id="home" class="hero">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <span class="section-kicker">Developer Portfolio</span>
+              <h1 class="hero-title">
+                Hi, I&apos;m Riya Suzain Soy
+                <span class="hero-title-accent">Web Developer</span>
+              </h1>
+              <p class="hero-lead">
+                I build clean, database-driven web applications using Python, Django, MySQL, HTML,
+                CSS, and C++. Focused on clear architecture,and dependable user experiences.
+              </p>
+
+              <div class="hero-actions">
+                <a href="#projects" class="btn-violet">
+                  View My Work
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg>
+                </a>
+                <a href="#modal-architecture" class="btn-text-link">Explore Django Architecture</a>
+              </div>
+            </div>
+
+            <div class="hero-visual">
+              <div class="hero-showcase-wrap">
+                <div class="deco-slab" aria-hidden="true"></div>
+                <div class="deco-outline-bottom" aria-hidden="true"></div>
+                <div class="deco-outline-left" aria-hidden="true"></div>
+                <div class="deco-orb" aria-hidden="true"></div>
+
+                <p class="hero-script-note" aria-hidden="true">
+                  Code<br />Creates<br />Value
+                </p>
+
+                <div class="code-window">
+                  <div class="window-bar">
+                    <div class="window-dots" aria-hidden="true">
+                      <span class="window-dot"></span>
+                      <span class="window-dot mid"></span>
+                      <span class="window-dot active"></span>
+                    </div>
+                    <span class="window-file">django_portfolio / views.py</span>
+                    <span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;</span>
+                  </div>
+
+                  <div class="code-body">
+                    <pre class="code-block"><code><span class="tok-kw">from</span> django.shortcuts <span class="tok-kw">import</span> render
+<span class="tok-kw">from</span> .models <span class="tok-kw">import</span> Project
+
+<span class="tok-kw">class</span> <span class="tok-cls">Developer</span>:
+  name = <span class="tok-str">&quot;Riya Suzain Soy&quot;</span>
+  stack = [<span class="tok-str">&quot;Python&quot;</span>, <span class="tok-str">&quot;Django&quot;</span>,
+           <span class="tok-str">&quot;MySQL&quot;</span>, <span class="tok-str">&quot;C++&quot;</span>, <span class="tok-str">&quot;HTML&quot;</span>, <span class="tok-str">&quot;CSS&quot;</span>]
+
+<span class="tok-kw">def</span> <span class="tok-fn">showcase</span>(request):
+  apps = Project.objects.filter(
+    built_with=<span class="tok-str">&quot;Django&quot;</span>
+  )
+  <span class="tok-kw">return</span> render(request, <span class="tok-str">&quot;home.html&quot;</span>,
+    { <span class="tok-str">&quot;projects&quot;</span>: [<span class="tok-str">&quot;Cake Take&quot;</span>, <span class="tok-str">&quot;Books&quot;</span>, <span class="tok-str">&quot;Movie&quot;</span>] })</code></pre>
+
+                    <div class="code-projects-strip">
+                      <a href="#modal-cake-take" class="mini-app-chip">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"></path>
+                          <path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"></path>
+                          <path d="M2 21h20"></path>
+                          <path d="M7 8v3"></path>
+                          <path d="M12 8v3"></path>
+                          <path d="M17 8v3"></path>
+                        </svg>
+                        <span>Cake Take</span>
+                      </a>
+                      <a href="#modal-books" class="mini-app-chip">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                          <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                        </svg>
+                        <span>Books</span>
+                      </a>
+                      <a href="#modal-movie" class="mini-app-chip">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <rect width="18" height="18" x="3" y="3" rx="2"></rect>
+                          <path d="M7 3v18"></path>
+                          <path d="M17 3v18"></path>
+                          <path d="M3 12h18"></path>
+                        </svg>
+                        <span>Movie</span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. STATS ROW -->
+          <div class="stats-grid" aria-label="Portfolio overview">
+            <div class="card-surface stat-card">
+              <span class="icon-box" aria-hidden="true">
+                <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"></path>
+                  <path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"></path>
+                  <path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"></path>
+                </svg>
+              </span>
+              <div>
+                <p class="stat-value">3+</p>
+                <p class="stat-label">Django Projects</p>
+              </div>
+            </div>
+
+            <div class="card-surface stat-card">
+              <span class="icon-box" aria-hidden="true">
+                <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m18 16 4-4-4-4"></path>
+                  <path d="m6 8-4 4 4 4"></path>
+                  <path d="m14.5 4-5 16"></path>
+                </svg>
+              </span>
+              <div>
+                <p class="stat-value">6</p>
+                <p class="stat-label">Core Technologies</p>
+              </div>
+            </div>
+
+            <div class="card-surface stat-card">
+              <span class="icon-box" aria-hidden="true">
+                <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M3 5v14a9 3 0 0 0 18 0V5"></path>
+                  <path d="M3 12a9 3 0 0 0 18 0"></path>
+                </svg>
+              </span>
+              <div>
+                <p class="stat-value">MySQL</p>
+                <p class="stat-label">Relational Schemas</p>
+              </div>
+            </div>
+
+            <div class="card-surface stat-card">
+              <span class="icon-box" aria-hidden="true">
+                <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="16" height="16" x="4" y="4" rx="2"></rect>
+                  <rect width="6" height="6" x="9" y="9" rx="1"></rect>
+                </svg>
+              </span>
+              <div>
+                <p class="stat-value">MVT</p>
+                <p class="stat-label">Clean Architecture</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           4. ABOUT ME SECTION
+           ================================================================= -->
+      <section id="about" class="section-pad">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-media">
+              <div class="about-frame">
+                <div class="about-glow-a" aria-hidden="true"></div>
+                <div class="about-glow-b" aria-hidden="true"></div>
+
+                <div class="about-top-row">
+                  <div class="mini-editor">
+                    <div class="mini-editor-head">
+                      <span>models.py</span>
+                      <span>MySQL</span>
+                    </div>
+                    <div class="mini-editor-code">
+                      <p><span class="tok-kw">class</span> Cake(models.Model):</p>
+                      <p class="indent">title = CharField(max_length=120)</p>
+                      <p class="indent">flavor = ForeignKey(Category)</p>
+                      <p class="indent">price = DecimalField(max_digits=7)</p>
+                    </div>
+                    <div class="editor-hinge" aria-hidden="true"></div>
+                  </div>
+
+                  <p class="about-script-note" aria-hidden="true">
+                    Clean Code<br />Good<br />Mood
+                  </p>
+                </div>
+
+                <div class="about-bottom-row">
+                  <a href="#modal-workflow" class="play-btn" aria-label="View development workflow">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <polygon points="6 3 20 12 6 21 6 3"></polygon>
+                    </svg>
+                  </a>
+                  <span class="flow-tag">Models &rarr; Views &rarr; Templates</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-copy">
+              <span class="section-kicker">About Me</span>
+              <h2 class="section-title">Turning Ideas Into Functional Web Apps</h2>
+              <p class="about-text">
+                I am a web developer passionate about building practical full-stack applications
+                from relational database schemas up to responsive dark-mode interfaces. Using
+                Django and Python backed by MySQL, I have created end-to-end projects spanning
+                online cake ordering, book catalogs, and movie discovery.
+              </p>
+
+              <div class="about-highlights">
+                <div class="mini-highlight">
+                  <span class="mini-highlight-icon" aria-hidden="true">
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect width="20" height="8" x="2" y="2" rx="2"></rect>
+                      <rect width="20" height="8" x="2" y="14" rx="2"></rect>
+                    </svg>
+                  </span>
+                  <div>
+                    <h3>Python &amp; Django</h3>
+                    <p>Backend Apps</p>
+                  </div>
+                </div>
+
+                <div class="mini-highlight">
+                  <span class="mini-highlight-icon" aria-hidden="true">
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                      <path d="M3 5v14a9 3 0 0 0 18 0V5"></path>
+                    </svg>
+                  </span>
+                  <div>
+                    <h3>MySQL</h3>
+                    <p>Schema Design</p>
+                  </div>
+                </div>
+
+                <div class="mini-highlight">
+                  <span class="mini-highlight-icon" aria-hidden="true">
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect width="18" height="7" x="3" y="3" rx="1"></rect>
+                      <rect width="9" height="7" x="3" y="14" rx="1"></rect>
+                      <rect width="5" height="7" x="16" y="14" rx="1"></rect>
+                    </svg>
+                  </span>
+                  <div>
+                    <h3>HTML, CSS &amp; C++</h3>
+                    <p>UI &amp; Logic</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           5. MARQUEE DIVIDER RIBBON
+           ================================================================= -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span class="marquee-item">Python <span class="marquee-sep">&middot;</span></span>
+          <span class="marquee-item">Django <span class="marquee-sep">&middot;</span></span>
+          <span class="marquee-item">MySQL <span class="marquee-sep">&middot;</span></span>
+          <span class="marquee-item">HTML <span class="marquee-sep">&middot;</span></span>
+          <span class="marquee-item">CSS <span class="marquee-sep">&middot;</span></span>
+          <span class="marquee-item">C++ <span class="marquee-sep">&middot;</span></span>
+          <span class="marquee-item">Cake Take <span class="marquee-sep">&middot;</span></span>
+          <span class="marquee-item">Books <span class="marquee-sep">&middot;</span></span>
+          <span class="marquee-item">Movie <span class="marquee-sep">&middot;</span></span>
+          <span class="marquee-item">Python <span class="marquee-sep">&middot;</span></span>
+          <span class="marquee-item">Django <span class="marquee-sep">&middot;</span></span>
+          <span class="marquee-item">MySQL <span class="marquee-sep">&middot;</span></span>
+          <span class="marquee-item">HTML <span class="marquee-sep">&middot;</span></span>
+          <span class="marquee-item">CSS <span class="marquee-sep">&middot;</span></span>
+          <span class="marquee-item">C++ <span class="marquee-sep">&middot;</span></span>
+          <span class="marquee-item">Cake Take <span class="marquee-sep">&middot;</span></span>
+          <span class="marquee-item">Books <span class="marquee-sep">&middot;</span></span>
+          <span class="marquee-item">Movie <span class="marquee-sep">&middot;</span></span>
+        </div>
+      </div>
+
+      <!-- =================================================================
+           6. SKILLS / WHAT I DO
+           ================================================================= -->
+      <section id="skills" class="section-pad">
+        <div class="container">
+          <div class="section-header-row">
+            <div>
+              <span class="section-kicker">My Skills</span>
+              <h2 class="section-title">What I Do</h2>
+              <p class="section-subtitle">
+                Core programming languages, frameworks, and database tools I use to deliver
+                dependable web applications.
+              </p>
+            </div>
+
+            <a href="#projects" class="btn-outline">
+              Explore Projects
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+
+          <div class="skills-grid">
+            <article class="card-surface skill-card">
+              <div class="skill-top">
+                <span class="icon-box" aria-hidden="true">
+                  <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="4 17 10 11 4 5"></polyline>
+                    <line x1="12" x2="20" y1="19" y2="19"></line>
+                  </svg>
+                </span>
+                <span class="skill-cat">Backend Language</span>
+              </div>
+              <h3 class="skill-title">Python</h3>
+              <p class="skill-desc">
+                Clean server-side scripting, business logic, data handling, and maintainable
+                object-oriented backend code.
+              </p>
+              <p class="skill-usage">Core language powering views, models, and utilities across all Django apps.</p>
+            </article>
+
+            <article class="card-surface skill-card">
+              <div class="skill-top">
+                <span class="icon-box" aria-hidden="true">
+                  <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="8" x="2" y="2" rx="2"></rect>
+                    <rect width="20" height="8" x="2" y="14" rx="2"></rect>
+                    <line x1="6" x2="6.01" y1="6" y2="6"></line>
+                    <line x1="6" x2="6.01" y1="18" y2="18"></line>
+                  </svg>
+                </span>
+                <span class="skill-cat">Web Framework</span>
+              </div>
+              <h3 class="skill-title">Django</h3>
+              <p class="skill-desc">
+                Structured MVT web applications featuring authentication, ORM queries, form
+                validation, routing, and admin workflows.
+              </p>
+              <p class="skill-usage">Used to build Cake Take, Books, and Movie end to end.</p>
+            </article>
+
+            <article class="card-surface skill-card">
+              <div class="skill-top">
+                <span class="icon-box" aria-hidden="true">
+                  <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                    <path d="M3 5v14a9 3 0 0 0 18 0V5"></path>
+                    <path d="M3 12a9 3 0 0 0 18 0"></path>
+                  </svg>
+                </span>
+                <span class="skill-cat">Database</span>
+              </div>
+              <h3 class="skill-title">MySQL</h3>
+              <p class="skill-desc">
+                Normalized relational schema design, foreign-key relationships, indexing, and
+                reliable CRUD persistence.
+              </p>
+              <p class="skill-usage">Stores cakes, orders, books, authors, movies, ratings, and watchlists.</p>
+            </article>
+
+            <article class="card-surface skill-card">
+              <div class="skill-top">
+                <span class="icon-box" aria-hidden="true">
+                  <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <path d="m10 13-2 2 2 2"></path>
+                    <path d="m14 17 2-2-2-2"></path>
+                  </svg>
+                </span>
+                <span class="skill-cat">Markup</span>
+              </div>
+              <h3 class="skill-title">HTML</h3>
+              <p class="skill-desc">
+                Semantic document structure, accessible forms, clear navigation hierarchies, and
+                Django template integration.
+              </p>
+              <p class="skill-usage">Powers reusable base layouts and dynamic storefront &amp; catalog pages.</p>
+            </article>
+
+            <article class="card-surface skill-card">
+              <div class="skill-top">
+                <span class="icon-box" aria-hidden="true">
+                  <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle>
+                    <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle>
+                    <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle>
+                    <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle>
+                    <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.93 0 1.65-.75 1.65-1.69 0-.44-.18-.84-.44-1.12a1.64 1.64 0 0 1 1.2-2.75H16c3.31 0 6-2.69 6-6 0-4.96-4.49-9-10-9z"></path>
+                  </svg>
+                </span>
+                <span class="skill-cat">Styling</span>
+              </div>
+              <h3 class="skill-title">CSS</h3>
+              <p class="skill-desc">
+                Responsive Grid and Flexbox layouts, modern dark-mode palettes, hover feedback,
+                and smooth CSS-only transitions and interactions.
+              </p>
+              <p class="skill-usage">Delivers consistent styling across desktop, tablet, and mobile screens.</p>
+            </article>
+
+            <article class="card-surface skill-card">
+              <div class="skill-top">
+                <span class="icon-box" aria-hidden="true">
+                  <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1"></path>
+                    <path d="M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"></path>
+                  </svg>
+                </span>
+                <span class="skill-cat">Programming</span>
+              </div>
+              <h3 class="skill-title">C++</h3>
+              <p class="skill-desc">
+                Strong fundamentals in object-oriented programming, memory awareness, data
+                structures, and algorithmic problem solving.
+              </p>
+              <p class="skill-usage">Builds logical precision that translates directly into cleaner backend code.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           7. PROJECTS SHOWCASE (PURE CSS RADIO FILTERS)
+           ================================================================= -->
+      <section id="projects" class="section-pad section-alt">
+        <div class="container">
+          <!-- Hidden radio inputs controlling pure CSS category filtering -->
+          <input type="radio" name="project-filter" id="filter-all" class="filter-radio" checked />
+          <input type="radio" name="project-filter" id="filter-ecommerce" class="filter-radio" />
+          <input type="radio" name="project-filter" id="filter-catalog" class="filter-radio" />
+          <input type="radio" name="project-filter" id="filter-entertainment" class="filter-radio" />
+
+          <div class="section-header-row projects-head">
+            <div>
+              <span class="section-kicker">My Portfolio</span>
+              <h2 class="section-title">My Recent Projects</h2>
+              <p class="section-subtitle">
+                Django and MySQL web applications built from database modeling to responsive
+                frontend interfaces.
+              </p>
+            </div>
+
+            <div class="filter-bar" role="group" aria-label="Filter projects by category">
+              <label for="filter-all" class="filter-label">All</label>
+              <label for="filter-ecommerce" class="filter-label">E-Commerce</label>
+              <label for="filter-catalog" class="filter-label">Catalog</label>
+              <label for="filter-entertainment" class="filter-label">Entertainment</label>
+            </div>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Card 1: Cake Take -->
+            <a href="#modal-cake-take" class="card-surface project-card cat-ecommerce">
+              <div class="project-preview preview-cake">
+                <div class="preview-window">
+                  <div class="pw-head">
+                    <span class="pw-head-brand">Cake Take</span>
+                    <span class="pw-tag">Django Store</span>
+                  </div>
+                  <div class="cake-body">
+                    <div class="cake-info">
+                      <div>
+                        <strong>Artisan Cakes</strong>
+                        <span>Custom flavors &amp; scheduled delivery</span>
+                      </div>
+                      <span class="cake-pill">Order Now</span>
+                    </div>
+                    <div class="cake-art" aria-hidden="true">
+                      <svg viewBox="0 0 80 80">
+                        <ellipse cx="40" cy="64" rx="28" ry="6" fill="#172A4D"></ellipse>
+                        <rect x="18" y="42" width="44" height="20" rx="5" fill="#1D4ED8"></rect>
+                        <rect x="24" y="26" width="32" height="17" rx="4" fill="#3B82F6"></rect>
+                        <path d="M24 31 Q30 38 36 31 Q42 38 48 31 Q52 36 56 31 L56 26 Q56 24 52 24 L28 24 Q24 24 24 26 Z" fill="#DBEAFE"></path>
+                        <circle cx="40" cy="18" r="4" fill="#38BDF8"></circle>
+                        <rect x="39" y="20" width="2" height="5" fill="#E0F2FE"></rect>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="pw-foot">
+                    <span>Truffle</span>
+                    <span>Red Velvet</span>
+                    <span>Custom</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-meta">
+                <div class="project-meta-text">
+                  <p class="project-cat">E-Commerce</p>
+                  <h3 class="project-title">Cake Take</h3>
+                  <p class="project-sub">Bakery Ordering Platform</p>
+                </div>
+                <span class="circle-arrow" aria-hidden="true">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg>
+                </span>
+              </div>
+            </a>
+
+            <!-- Card 2: Books -->
+            <a href="#modal-books" class="card-surface project-card cat-catalog">
+              <div class="project-preview preview-books">
+                <div class="preview-window">
+                  <div class="pw-head">
+                    <span class="pw-head-brand">Books</span>
+                    <span class="pw-tag">Catalog App</span>
+                  </div>
+                  <div class="books-body">
+                    <div class="books-search">Search title, author, genre...</div>
+                    <div class="books-row">
+                      <div class="book-spine spine-1">Clean Code</div>
+                      <div class="book-spine spine-2">Python 101</div>
+                      <div class="book-spine spine-3">SQL Guide</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-meta">
+                <div class="project-meta-text">
+                  <p class="project-cat">Catalog</p>
+                  <h3 class="project-title">Books</h3>
+                  <p class="project-sub">Online Bookstore &amp; Catalog</p>
+                </div>
+                <span class="circle-arrow" aria-hidden="true">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg>
+                </span>
+              </div>
+            </a>
+
+            <!-- Card 3: Movie -->
+            <a href="#modal-movie" class="card-surface project-card cat-entertainment">
+              <div class="project-preview preview-movie">
+                <div class="preview-window">
+                  <div class="pw-head">
+                    <span class="pw-head-brand">Movie</span>
+                    <span class="pw-tag">Watchlist</span>
+                  </div>
+                  <div class="movie-body">
+                    <div class="movie-banner">
+                      <div>
+                        <strong>Featured Screening</strong>
+                        <span>Sci-Fi &middot; Drama</span>
+                      </div>
+                      <span class="movie-play" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                          <polygon points="6 3 20 12 6 21 6 3"></polygon>
+                        </svg>
+                      </span>
+                    </div>
+                    <div class="movie-posters">
+                      <div class="movie-poster poster-1">Action</div>
+                      <div class="movie-poster poster-2">Mystery</div>
+                      <div class="movie-poster poster-3">Classic</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-meta">
+                <div class="project-meta-text">
+                  <p class="project-cat">Entertainment</p>
+                  <h3 class="project-title">Movie</h3>
+                  <p class="project-sub">Cinema &amp; Watchlist App</p>
+                </div>
+                <span class="circle-arrow" aria-hidden="true">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14"></path>
+                    <path d="m12 5 7 7-7 7"></path>
+                  </svg>
+                </span>
+              </div>
+            </a>
+
+          </div>
+
+          <div class="projects-cta-center">
+            <a href="#modal-architecture" class="btn-violet">
+              Inspect Django Architecture
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           8. PROJECT HIGHLIGHTS ROW (3-COLUMN CARDS)
+           ================================================================= -->
+      <section class="section-pad">
+        <div class="container">
+          <span class="section-kicker">Project Highlights</span>
+          <h2 class="section-title">Built With Django &amp; MySQL</h2>
+          <p class="section-subtitle">
+            Key architectural decisions behind Cake Take, Books, and Movie.
+          </p>
+
+          <div class="highlights-grid">
+            <a
+              href="https://github.com/riyasuzainsoy/Cakes---Project/tree/main/cakes"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="card-surface highlight-card highlight-card-link"
+            >
+              <div>
+                <p class="highlight-focus">Order &amp; Cart Workflow</p>
+                <h3 class="highlight-title">Cake Take</h3>
+                <p class="highlight-desc">
+                  Structured product variants, session-aware cart items, custom delivery notes,
+                  and order status management connected cleanly to MySQL.
+                </p>
+              </div>
+              <div class="highlight-foot">
+                <p class="highlight-stack">Django &middot; Python &middot; MySQL</p>
+                <span class="highlight-cta">
+                  GitHub
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </span>
+              </div>
+            </a>
+
+            <article class="card-surface highlight-card">
+              <div>
+                <p class="highlight-focus">Relational Search &amp; Filtering</p>
+                <h3 class="highlight-title">Books</h3>
+                <p class="highlight-desc">
+                  Organized books, authors, genres, and reader reviews across normalized tables
+                  for fast keyword search and dependable filtering.
+                </p>
+              </div>
+              <div class="highlight-foot">
+                <p class="highlight-stack">Django ORM &middot; MySQL &middot; HTML/CSS</p>
+              </div>
+            </article>
+
+            <a
+              href="https://github.com/riyasuzainsoy/movies"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="card-surface highlight-card highlight-card-link"
+            >
+              <div>
+                <p class="highlight-focus">Ratings &amp; Personal Watchlists</p>
+                <h3 class="highlight-title">Movie</h3>
+                <p class="highlight-desc">
+                  Built authenticated watchlist tracking, average rating calculation, and
+                  dark-mode cinema detail templates with clean URL routing.
+                </p>
+              </div>
+              <div class="highlight-foot">
+                <p class="highlight-stack">Django &middot; Python &middot; CSS Grid</p>
+                <span class="highlight-cta">
+                  GitHub
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           9. CONTACT SECTION (PURE HTML5 FORM)
+           ================================================================= -->
+      <section id="contact" class="section-pad contact-section">
+        <svg class="contact-wave" viewBox="0 0 600 400" fill="none" aria-hidden="true">
+          <path d="M40 340 C 160 220, 290 360, 420 200 C 500 100, 540 90, 620 60" stroke="url(#waveGrad)" stroke-width="1.5"></path>
+          <path d="M0 370 C 150 260, 280 390, 440 240 C 520 150, 560 140, 620 120" stroke="url(#waveGrad)" stroke-width="1.2"></path>
+          <path d="M110 400 C 230 300, 340 410, 480 280 C 550 210, 580 190, 630 170" stroke="url(#waveGrad)" stroke-width="1"></path>
+          <defs>
+            <linearGradient id="waveGrad" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#3B82F6" stop-opacity="0"></stop>
+              <stop offset="0.55" stop-color="#3B82F6" stop-opacity="0.65"></stop>
+              <stop offset="1" stop-color="#60A5FA" stop-opacity="0.9"></stop>
+            </linearGradient>
+          </defs>
+        </svg>
+
+        <div class="container">
+          <div class="contact-grid">
+            <div class="contact-info">
+              <span class="section-kicker">Get In Touch</span>
+              <h2 class="section-title">Let&apos;s Work Together</h2>
+              <p class="section-subtitle">
+                Have a Django project in mind, a web development role, or just want to say hello?
+                Send a message using the form and I&apos;ll get back to you promptly.
+              </p>
+
+              <div class="contact-details">
+                <div class="contact-item">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                    </svg>
+                  </span>
+                  <a href="mailto:riyasoy2002@gmail.com" class="contact-link">riyasoy2002@gmail.com</a>
+                </div>
+
+                <div class="contact-item">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="m18 16 4-4-4-4"></path>
+                      <path d="m6 8-4 4 4 4"></path>
+                      <path d="m14.5 4-5 16"></path>
+                    </svg>
+                  </span>
+                  <p class="contact-meta">Python &middot; Django &middot; MySQL &middot; HTML &middot; CSS &middot; C++</p>
+                </div>
+
+                <div class="contact-item">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                  </span>
+                  <p class="contact-meta">Available for web development projects &amp; collaborations</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-form-wrap">
+              <form
+                class="contact-form"
+                action="mailto:riyasoy2002@gmail.com"
+                method="post"
+                enctype="text/plain"
+              >
+                <div>
+                  <label for="contact-name" class="sr-only">Your Name</label>
+                  <input
+                    id="contact-name"
+                    name="Name"
+                    type="text"
+                    placeholder="Your Name"
+                    autocomplete="name"
+                    required
+                    minlength="2"
+                    class="form-field form-input"
+                  />
+                </div>
+
+                <div>
+                  <label for="contact-email" class="sr-only">Your Email</label>
+                  <input
+                    id="contact-email"
+                    name="Email"
+                    type="email"
+                    placeholder="Your Email"
+                    autocomplete="email"
+                    required
+                    class="form-field form-input"
+                  />
+                </div>
+
+                <div>
+                  <label for="contact-message" class="sr-only">Your Message</label>
+                  <textarea
+                    id="contact-message"
+                    name="Message"
+                    rows="5"
+                    placeholder="Your Message"
+                    required
+                    minlength="8"
+                    class="form-field form-textarea"
+                  ></textarea>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn-violet">
+                    Send Message
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="m22 2-7 20-4-9-9-4Z"></path>
+                      <path d="M22 2 11 13"></path>
+                    </svg>
+                  </button>
+                  <p class="form-note">
+                    Opens your email app addressed to
+                    <a href="mailto:riyasoy2002@gmail.com">riyasoy2002@gmail.com</a>
+                  </p>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===================================================================
+         10. FOOTER
+         =================================================================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href="#home" class="brand">
+              <span class="brand-mark" aria-hidden="true">R</span>
+              <span class="brand-text">Riya Soy</span>
+            </a>
+            <p class="footer-tagline">Code &middot; Build &middot; Deploy</p>
+
+            <div class="footer-social">
+              <a href="mailto:riyasoy2002@gmail.com" class="social-btn" aria-label="Email Riya Soy">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </a>
+              <a href="#projects" class="social-btn" aria-label="View projects">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M2 12h20"></path>
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                </svg>
+              </a>
+              <a href="#home" class="social-btn" aria-label="Back to top">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m18 15-6-6-6 6"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Quick Links</h3>
+            <ul class="footer-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Core Skills</h3>
+            <ul class="footer-links">
+              <li><a href="#skills">Python</a></li>
+              <li><a href="#skills">Django</a></li>
+              <li><a href="#skills">MySQL</a></li>
+              <li><a href="#skills">HTML</a></li>
+              <li><a href="#skills">CSS</a></li>
+              <li><a href="#skills">C++</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer-heading">Start a Conversation</h3>
+            <p class="footer-quick-text">
+              Send a quick note to get in touch about web development work or Django projects.
+            </p>
+            <form
+              class="footer-quick-form"
+              action="mailto:riyasoy2002@gmail.com"
+              method="post"
+              enctype="text/plain"
+            >
+              <label for="footer-email" class="sr-only">Your email address</label>
+              <input
+                id="footer-email"
+                name="Email"
+                type="email"
+                placeholder="Your email address"
+                required
+                class="footer-input"
+              />
+              <button type="submit" class="footer-submit" aria-label="Email Riya Soy">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 Riya Soy. All rights reserved.</p>
+          <p>Built with pure HTML &amp; CSS &middot; riyasoy2002@gmail.com</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ===================================================================
+         11. PURE CSS :TARGET MODALS
+         =================================================================== -->
+
+    <!-- Cake Take Case Study Modal -->
+    <div id="modal-cake-take" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="cake-title">
+      <a href="#projects" class="modal-backdrop" aria-label="Close Cake Take modal"></a>
+      <div class="modal-dialog">
+        <div class="modal-head">
+          <div>
+            <p class="modal-meta"><span>01</span><span>&middot;</span><span>E-Commerce</span><span>&middot;</span><span>2025</span></p>
+            <h2 id="cake-title" class="modal-title">Cake Take</h2>
+            <p class="modal-sub">Bakery Ordering Platform</p>
+          </div>
+          <a href="#projects" class="modal-close" aria-label="Close">&times;</a>
+        </div>
+
+        <div class="project-preview preview-cake expanded">
+          <div class="preview-window">
+            <div class="pw-head">
+              <span class="pw-head-brand">Cake Take</span>
+              <span class="pw-tag">Django Storefront</span>
+            </div>
+            <div class="cake-body">
+              <div class="cake-info">
+                <div>
+                  <strong>Artisan Cakes &amp; Custom Orders</strong>
+                  <span>Browse truffle, red velvet, fruit, and custom celebration cakes with scheduled delivery.</span>
+                </div>
+                <span class="cake-pill">Order Now</span>
+              </div>
+              <div class="cake-art" aria-hidden="true">
+                <svg viewBox="0 0 80 80">
+                  <ellipse cx="40" cy="64" rx="28" ry="6" fill="#172A4D"></ellipse>
+                  <rect x="18" y="42" width="44" height="20" rx="5" fill="#1D4ED8"></rect>
+                  <rect x="24" y="26" width="32" height="17" rx="4" fill="#3B82F6"></rect>
+                  <path d="M24 31 Q30 38 36 31 Q42 38 48 31 Q52 36 56 31 L56 26 Q56 24 52 24 L28 24 Q24 24 24 26 Z" fill="#DBEAFE"></path>
+                  <circle cx="40" cy="18" r="4" fill="#38BDF8"></circle>
+                  <rect x="39" y="20" width="2" height="5" fill="#E0F2FE"></rect>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-stack-bar">
+          <div><strong>Stack:</strong> Django &middot; Python &middot; MySQL &middot; HTML &middot; CSS</div>
+          <div>Role: Full-Stack Developer</div>
+        </div>
+
+        <div class="modal-cols">
+          <div>
+            <h3 class="modal-h3">Project Overview</h3>
+            <p class="modal-desc">
+              Cake Take is a full-stack online bakery and cake ordering web application built with
+              Django, Python, MySQL, HTML, and CSS. Visitors browse curated flavor categories,
+              customize cake weight and messages, manage their shopping cart, and place orders
+              tracked smoothly through the Django admin panel.
+            </p>
+            <h3 class="modal-h3" style="margin-top:22px;">Key Features</h3>
+            <ul class="feature-list">
+              <li>Category browsing for chocolate, truffle, fruit, and custom celebration cakes</li>
+              <li>Cart management with quantity updates, weight selection, and automatic subtotals</li>
+              <li>Customer order placement form with delivery date and custom message fields</li>
+              <li>Django admin dashboard for updating stock, pricing, and order fulfillment status</li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="modal-side-box">
+              <h3 class="modal-h3">Django MVT Flow</h3>
+              <dl class="mvt-dl">
+                <div><dt>Models</dt><dd>Category, Cake, CartItem, Order, and OrderItem linked via foreign keys in MySQL.</dd></div>
+                <div><dt>Views</dt><dd>Catalog listing, cake detail, cart add/update/remove handlers, and checkout view.</dd></div>
+                <div><dt>Templates</dt><dd>Reusable dark-accented base layout with responsive product grids and cart summary.</dd></div>
+              </dl>
+            </div>
+            <div class="modal-side-box">
+              <h3 class="modal-h3">MySQL Tables</h3>
+              <div class="table-item">
+                <div class="table-item-head"><strong>cakes</strong><span>Belongs to categories</span></div>
+                <p class="table-fields">id, category_id, name, flavor, weight_kg, price</p>
+              </div>
+              <div class="table-item">
+                <div class="table-item-head"><strong>cart_items</strong><span>Links users &amp; cakes</span></div>
+                <p class="table-fields">id, user_id, cake_id, quantity, custom_note</p>
+              </div>
+              <div class="table-item">
+                <div class="table-item-head"><strong>orders</strong><span>Has many order_items</span></div>
+                <p class="table-fields">id, user_id, total_amount, delivery_date, status</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-foot">
+          <p class="routes-line"><strong>Routes:</strong> /cakes/ &nbsp; /cakes/&lt;slug&gt;/ &nbsp; /cart/ &nbsp; /checkout/ &nbsp; /orders/</p>
+          <div class="modal-foot-actions">
+            <a
+              href="https://github.com/riyasuzainsoy/Cakes---Project/tree/main/cakes"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-outline"
+            >
+              View on GitHub &nearr;
+            </a>
+            <a href="#contact" class="btn-violet" style="height:40px;padding:0 20px;font-size:0.8rem;">Ask About Cake Take &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Books Case Study Modal -->
+    <div id="modal-books" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="books-title">
+      <a href="#projects" class="modal-backdrop" aria-label="Close Books modal"></a>
+      <div class="modal-dialog">
+        <div class="modal-head">
+          <div>
+            <p class="modal-meta"><span>02</span><span>&middot;</span><span>Catalog</span><span>&middot;</span><span>2025</span></p>
+            <h2 id="books-title" class="modal-title">Books</h2>
+            <p class="modal-sub">Online Bookstore &amp; Catalog</p>
+          </div>
+          <a href="#projects" class="modal-close" aria-label="Close">&times;</a>
+        </div>
+
+        <div class="project-preview preview-books expanded">
+          <div class="preview-window">
+            <div class="pw-head">
+              <span class="pw-head-brand">Books</span>
+              <span class="pw-tag">Library Catalog</span>
+            </div>
+            <div class="books-body">
+              <div class="books-search">Search title, author, ISBN, or genre...</div>
+              <div class="books-row">
+                <div class="book-spine spine-1">Clean Code</div>
+                <div class="book-spine spine-2">Python 101</div>
+                <div class="book-spine spine-3">SQL Guide</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-stack-bar">
+          <div><strong>Stack:</strong> Django &middot; Python &middot; MySQL &middot; HTML &middot; CSS</div>
+          <div>Role: Full-Stack Developer</div>
+        </div>
+
+        <div class="modal-cols">
+          <div>
+            <h3 class="modal-h3">Project Overview</h3>
+            <p class="modal-desc">
+              Books is a structured bookstore and library management web application developed with
+              Django and MySQL. It organizes titles by author and genre, offers instant search and
+              filtering, lets authenticated users save favorites and post reviews, and provides clean
+              paginated browsing.
+            </p>
+            <h3 class="modal-h3" style="margin-top:22px;">Key Features</h3>
+            <ul class="feature-list">
+              <li>Dynamic search by title, author name, or ISBN alongside multi-genre filtering</li>
+              <li>Normalized relational schema separating Authors, Genres, Books, and Reviews</li>
+              <li>Detailed book pages with synopsis, publication info, and rating summary</li>
+              <li>User authentication flow for saving reading lists and submitting reviews</li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="modal-side-box">
+              <h3 class="modal-h3">Django MVT Flow</h3>
+              <dl class="mvt-dl">
+                <div><dt>Models</dt><dd>Author, Genre, Book, and Review models enforcing clean relational integrity.</dd></div>
+                <div><dt>Views</dt><dd>Search and filter queryset views, paginated catalog views, and review submission.</dd></div>
+                <div><dt>Templates</dt><dd>Editorial catalog cards, clean detail layouts, and accessible HTML forms.</dd></div>
+              </dl>
+            </div>
+            <div class="modal-side-box">
+              <h3 class="modal-h3">MySQL Tables</h3>
+              <div class="table-item">
+                <div class="table-item-head"><strong>authors</strong><span>Has many books</span></div>
+                <p class="table-fields">id, full_name, bio, country</p>
+              </div>
+              <div class="table-item">
+                <div class="table-item-head"><strong>books</strong><span>Belongs to author</span></div>
+                <p class="table-fields">id, author_id, genre_id, title, isbn, published_year</p>
+              </div>
+              <div class="table-item">
+                <div class="table-item-head"><strong>reviews</strong><span>Links books &amp; users</span></div>
+                <p class="table-fields">id, book_id, user_id, rating, comment, created_at</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-foot">
+          <p class="routes-line"><strong>Routes:</strong> /books/ &nbsp; /books/search/ &nbsp; /books/&lt;id&gt;/ &nbsp; /authors/&lt;id&gt;/ &nbsp; /reading-list/</p>
+          <a href="#contact" class="btn-violet" style="height:42px;padding:0 22px;font-size:0.8rem;">Ask About Books &rarr;</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Movie Case Study Modal -->
+    <div id="modal-movie" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="movie-title">
+      <a href="#projects" class="modal-backdrop" aria-label="Close Movie modal"></a>
+      <div class="modal-dialog">
+        <div class="modal-head">
+          <div>
+            <p class="modal-meta"><span>03</span><span>&middot;</span><span>Entertainment</span><span>&middot;</span><span>2025</span></p>
+            <h2 id="movie-title" class="modal-title">Movie</h2>
+            <p class="modal-sub">Cinema &amp; Watchlist App</p>
+          </div>
+          <a href="#projects" class="modal-close" aria-label="Close">&times;</a>
+        </div>
+
+        <div class="project-preview preview-movie expanded">
+          <div class="preview-window">
+            <div class="pw-head">
+              <span class="pw-head-brand">Movie</span>
+              <span class="pw-tag">Watchlist Platform</span>
+            </div>
+            <div class="movie-body">
+              <div class="movie-banner">
+                <div>
+                  <strong>Featured Screening</strong>
+                  <span>Sci-Fi &middot; Drama &middot; Personal Watchlists</span>
+                </div>
+                <span class="movie-play" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <polygon points="6 3 20 12 6 21 6 3"></polygon>
+                  </svg>
+                </span>
+              </div>
+              <div class="movie-posters">
+                <div class="movie-poster poster-1">Action</div>
+                <div class="movie-poster poster-2">Mystery</div>
+                <div class="movie-poster poster-3">Classic</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-stack-bar">
+          <div><strong>Stack:</strong> Django &middot; Python &middot; MySQL &middot; HTML &middot; CSS</div>
+          <div>Role: Full-Stack Developer</div>
+        </div>
+
+        <div class="modal-cols">
+          <div>
+            <h3 class="modal-h3">Project Overview</h3>
+            <p class="modal-desc">
+              Movie is an entertainment discovery web app crafted in Django, Python, MySQL, HTML,
+              and CSS. Users explore films by release year and genre, inspect cast and runtime
+              details, rate titles, and organize movies inside their personal watchlist.
+            </p>
+            <h3 class="modal-h3" style="margin-top:22px;">Key Features</h3>
+            <ul class="feature-list">
+              <li>Curated discovery feed organized by genre, release year, and community rating</li>
+              <li>Detailed film page with synopsis, director, cast list, and runtime metadata</li>
+              <li>One-click personal watchlist synced to each authenticated user account</li>
+              <li>Rating and feedback form backed by MySQL with aggregated average scores</li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="modal-side-box">
+              <h3 class="modal-h3">Django MVT Flow</h3>
+              <dl class="mvt-dl">
+                <div><dt>Models</dt><dd>Genre, Movie, CastMember, Rating, and WatchlistEntry relational models.</dd></div>
+                <div><dt>Views</dt><dd>Discovery feed, genre filter views, movie detail, and watchlist toggle handler.</dd></div>
+                <div><dt>Templates</dt><dd>Widescreen cinema cards, dark-mode detail views, and rating forms.</dd></div>
+              </dl>
+            </div>
+            <div class="modal-side-box">
+              <h3 class="modal-h3">MySQL Tables</h3>
+              <div class="table-item">
+                <div class="table-item-head"><strong>movies</strong><span>Has many ratings</span></div>
+                <p class="table-fields">id, title, release_year, runtime_min, director, genre_id</p>
+              </div>
+              <div class="table-item">
+                <div class="table-item-head"><strong>ratings</strong><span>Links movies &amp; users</span></div>
+                <p class="table-fields">id, movie_id, user_id, score, review_text</p>
+              </div>
+              <div class="table-item">
+                <div class="table-item-head"><strong>watchlist_entries</strong><span>Unique user+movie</span></div>
+                <p class="table-fields">id, user_id, movie_id, added_at</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-foot">
+          <p class="routes-line"><strong>Routes:</strong> /movies/ &nbsp; /movies/genre/&lt;slug&gt;/ &nbsp; /movies/&lt;id&gt;/ &nbsp; /watchlist/ &nbsp; /rate/</p>
+          <div class="modal-foot-actions">
+            <a
+              href="https://github.com/riyasuzainsoy/movies"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-outline"
+            >
+              View on GitHub &nearr;
+            </a>
+            <a href="#contact" class="btn-violet" style="height:40px;padding:0 20px;font-size:0.8rem;">Ask About Movie &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pure CSS Interactive Architecture Explorer Modal -->
+    <div id="modal-architecture" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="arch-title">
+      <a href="#projects" class="modal-backdrop" aria-label="Close architecture explorer"></a>
+      <div class="modal-dialog">
+        <div class="modal-head">
+          <div>
+            <p class="modal-meta">Interactive Explorer (Pure CSS Tabs)</p>
+            <h2 id="arch-title" class="modal-title">Django MVT &amp; MySQL Architecture</h2>
+          </div>
+          <a href="#projects" class="modal-close" aria-label="Close">&times;</a>
+        </div>
+
+        <input type="radio" name="arch-tab" id="arch-cake" class="arch-radio" checked />
+        <input type="radio" name="arch-tab" id="arch-books" class="arch-radio" />
+        <input type="radio" name="arch-tab" id="arch-movie" class="arch-radio" />
+
+        <div class="arch-tabs" role="group" aria-label="Select project schema">
+          <label for="arch-cake" class="arch-tab-label">Cake Take</label>
+          <label for="arch-books" class="arch-tab-label">Books</label>
+          <label for="arch-movie" class="arch-tab-label">Movie</label>
+        </div>
+
+        <!-- Cake Take Panel -->
+        <div class="arch-panel arch-panel-cake">
+          <div class="arch-mvt-grid">
+            <div class="arch-box">
+              <h4>Models</h4>
+              <span class="arch-sub">ORM &amp; MySQL</span>
+              <p>Category, Cake, CartItem, Order, and OrderItem linked via foreign keys in MySQL.</p>
+            </div>
+            <div class="arch-box">
+              <h4>Views</h4>
+              <span class="arch-sub">Python Logic</span>
+              <p>Catalog listing, cake detail view, cart add/update/remove handlers, and checkout view.</p>
+            </div>
+            <div class="arch-box">
+              <h4>Templates</h4>
+              <span class="arch-sub">HTML &amp; CSS</span>
+              <p>Reusable dark-accented base layout with responsive product grids and cart drawer.</p>
+            </div>
+          </div>
+          <div class="arch-tables-grid">
+            <div class="arch-table-card">
+              <h5>cakes</h5>
+              <ul><li>id</li><li>category_id</li><li>name</li><li>flavor</li><li>weight_kg</li><li>price</li></ul>
+            </div>
+            <div class="arch-table-card">
+              <h5>cart_items</h5>
+              <ul><li>id</li><li>user_id</li><li>cake_id</li><li>quantity</li><li>custom_note</li></ul>
+            </div>
+            <div class="arch-table-card">
+              <h5>orders</h5>
+              <ul><li>id</li><li>user_id</li><li>total_amount</li><li>delivery_date</li><li>status</li></ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Books Panel -->
+        <div class="arch-panel arch-panel-books">
+          <div class="arch-mvt-grid">
+            <div class="arch-box">
+              <h4>Models</h4>
+              <span class="arch-sub">ORM &amp; MySQL</span>
+              <p>Author, Genre, Book, and Review models enforcing clean relational integrity.</p>
+            </div>
+            <div class="arch-box">
+              <h4>Views</h4>
+              <span class="arch-sub">Python Logic</span>
+              <p>Search and filter queryset views, paginated catalog views, and review submission.</p>
+            </div>
+            <div class="arch-box">
+              <h4>Templates</h4>
+              <span class="arch-sub">HTML &amp; CSS</span>
+              <p>Editorial catalog cards, clean detail layouts, and accessible HTML forms.</p>
+            </div>
+          </div>
+          <div class="arch-tables-grid">
+            <div class="arch-table-card">
+              <h5>authors</h5>
+              <ul><li>id</li><li>full_name</li><li>bio</li><li>country</li></ul>
+            </div>
+            <div class="arch-table-card">
+              <h5>books</h5>
+              <ul><li>id</li><li>author_id</li><li>genre_id</li><li>title</li><li>isbn</li><li>published_year</li></ul>
+            </div>
+            <div class="arch-table-card">
+              <h5>reviews</h5>
+              <ul><li>id</li><li>book_id</li><li>user_id</li><li>rating</li><li>comment</li></ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Movie Panel -->
+        <div class="arch-panel arch-panel-movie">
+          <div class="arch-mvt-grid">
+            <div class="arch-box">
+              <h4>Models</h4>
+              <span class="arch-sub">ORM &amp; MySQL</span>
+              <p>Genre, Movie, CastMember, Rating, and WatchlistEntry relational models.</p>
+            </div>
+            <div class="arch-box">
+              <h4>Views</h4>
+              <span class="arch-sub">Python Logic</span>
+              <p>Discovery feed, genre filter views, movie detail view, and watchlist toggle.</p>
+            </div>
+            <div class="arch-box">
+              <h4>Templates</h4>
+              <span class="arch-sub">HTML &amp; CSS</span>
+              <p>Widescreen cinema cards, dark-mode detail views, and interactive rating controls.</p>
+            </div>
+          </div>
+          <div class="arch-tables-grid">
+            <div class="arch-table-card">
+              <h5>movies</h5>
+              <ul><li>id</li><li>title</li><li>release_year</li><li>runtime_min</li><li>director</li><li>genre_id</li></ul>
+            </div>
+            <div class="arch-table-card">
+              <h5>ratings</h5>
+              <ul><li>id</li><li>movie_id</li><li>user_id</li><li>score</li><li>review_text</li></ul>
+            </div>
+            <div class="arch-table-card">
+              <h5>watchlist_entries</h5>
+              <ul><li>id</li><li>user_id</li><li>movie_id</li><li>added_at</li></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Development Workflow Modal -->
+    <div id="modal-workflow" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="workflow-title">
+      <a href="#about" class="modal-backdrop" aria-label="Close development workflow"></a>
+      <div class="modal-dialog compact">
+        <div class="modal-head">
+          <div>
+            <p class="modal-meta">Development Process</p>
+            <h2 id="workflow-title" class="modal-title">How I Build Django Applications</h2>
+          </div>
+          <a href="#about" class="modal-close" aria-label="Close">&times;</a>
+        </div>
+        <div class="workflow-list">
+          <div class="workflow-step">
+            <span class="workflow-num">01.</span>
+            <div>
+              <h3>Plan Schema &amp; Features</h3>
+              <p>Map out core user flows and design normalized MySQL tables with clear foreign keys before writing views.</p>
+            </div>
+          </div>
+          <div class="workflow-step">
+            <span class="workflow-num">02.</span>
+            <div>
+              <h3>Model &amp; Admin Setup</h3>
+              <p>Implement Django models, run migrations, and configure the admin panel so records can be managed reliably.</p>
+            </div>
+          </div>
+          <div class="workflow-step">
+            <span class="workflow-num">03.</span>
+            <div>
+              <h3>Build Views &amp; Validation</h3>
+              <p>Write clean Python views, URL routes, CSRF-protected forms, and ORM queries for search, carts, and watchlists.</p>
+            </div>
+          </div>
+          <div class="workflow-step">
+            <span class="workflow-num">04.</span>
+            <div>
+              <h3>Craft Responsive Templates</h3>
+              <p>Deliver crisp HTML and CSS layouts with consistent dark-mode contrast, smooth hover feedback, and accessible markup.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
