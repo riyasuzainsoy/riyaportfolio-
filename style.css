@@ -1,8 +1,4 @@
-/* ==========================================================================
-   Riya Soy — Web Developer Portfolio
-   Pure HTML & CSS (Zero JavaScript)
-   Modern Dark Mode · Midnight Navy & Electric Blue
-   ========================================================================== */
+
 
 :root {
   color-scheme: dark;
@@ -44,7 +40,6 @@
   --container: 1200px;
 }
 
-/* Reset & Base */
 *,
 *::before,
 *::after {
@@ -110,7 +105,7 @@ ol {
   list-style: none;
 }
 
-/* Accessibility Helpers */
+
 .sr-only {
   position: absolute;
   width: 1px;
@@ -128,7 +123,7 @@ ol {
   outline-offset: 3px;
 }
 
-/* Custom Dark Blue Scrollbar */
+
 ::-webkit-scrollbar {
   width: 8px;
 }
@@ -146,7 +141,7 @@ ol {
   background: #2f559e;
 }
 
-/* Layout Container */
+
 .container {
   width: 100%;
   max-width: var(--container);
@@ -160,7 +155,7 @@ ol {
   }
 }
 
-/* Typography & Shared Tokens */
+
 .section-kicker {
   display: inline-block;
   font-size: 0.78rem;
@@ -290,7 +285,7 @@ ol {
   flex-shrink: 0;
 }
 
-/* Brand Mark */
+
 .brand {
   display: inline-flex;
   align-items: center;
@@ -322,9 +317,6 @@ ol {
   color: var(--text-primary);
 }
 
-/* ==========================================================================
-   1. STICKY HEADER & PURE CSS MOBILE DRAWER
-   ========================================================================== */
 .site-header {
   position: sticky;
   top: 0;
@@ -487,9 +479,7 @@ ol {
   }
 }
 
-/* ==========================================================================
-   2. HERO SECTION
-   ========================================================================== */
+
 .hero {
   position: relative;
   padding-block: 52px 56px;
@@ -573,7 +563,7 @@ ol {
   gap: 20px;
 }
 
-/* Layered Hero Code Showcase matching reference geometry */
+
 .hero-visual {
   position: relative;
   animation: fadeSlideUp 780ms 120ms var(--ease-out) both;
@@ -777,9 +767,7 @@ ol {
   flex-shrink: 0;
 }
 
-/* ==========================================================================
-   3. STATS ROW
-   ========================================================================== */
+
 .stats-grid {
   margin-top: 64px;
   display: grid;
@@ -856,9 +844,7 @@ ol {
   color: #9db2d1;
 }
 
-/* ==========================================================================
-   4. ABOUT ME SECTION
-   ========================================================================== */
+
 .about-grid {
   display: grid;
   gap: 48px;
@@ -1085,10 +1071,6 @@ ol {
   font-size: 0.72rem;
   color: #849ec2;
 }
-
-/* ==========================================================================
-   5. MARQUEE DIVIDER RIBBON
-   ========================================================================== */
 .marquee {
   overflow: hidden;
   border-block: 1px solid rgba(59, 130, 246, 0.14);
@@ -1122,9 +1104,7 @@ ol {
   color: var(--accent-bright);
 }
 
-/* ==========================================================================
-   6. SKILLS / WHAT I DO
-   ========================================================================== */
+
 .section-header-row {
   display: flex;
   flex-direction: column;
@@ -1199,9 +1179,7 @@ ol {
   color: #849ec2;
 }
 
-/* ==========================================================================
-   7. PROJECTS SHOWCASE (PURE CSS RADIO FILTERS — CAKE TAKE, BOOKS, MOVIE)
-   ========================================================================== */
+
 .filter-radio {
   position: absolute;
   opacity: 0;
@@ -1239,7 +1217,7 @@ ol {
   color: #ffffff;
 }
 
-/* Active filter pill states via sibling selectors */
+
 #filter-all:checked ~ .projects-head label[for="filter-all"],
 #filter-ecommerce:checked ~ .projects-head label[for="filter-ecommerce"],
 #filter-catalog:checked ~ .projects-head label[for="filter-catalog"],
@@ -1269,7 +1247,7 @@ ol {
   }
 }
 
-/* Pure CSS Filtering Logic */
+
 #filter-ecommerce:checked ~ .projects-grid .project-card:not(.cat-ecommerce),
 #filter-catalog:checked ~ .projects-grid .project-card:not(.cat-catalog),
 #filter-entertainment:checked ~ .projects-grid .project-card:not(.cat-entertainment) {
@@ -1349,7 +1327,7 @@ ol {
   gap: 5px;
 }
 
-/* Cake Take miniature storefront */
+
 .cake-body {
   display: grid;
   grid-template-columns: 3fr 2fr;
@@ -1415,7 +1393,7 @@ ol {
   color: #93c5fd;
 }
 
-/* Books miniature catalog */
+
 .books-body {
   display: flex;
   flex-direction: column;
@@ -1476,7 +1454,7 @@ ol {
   background: linear-gradient(180deg, #2563eb, #172554);
 }
 
-/* Movie miniature cinema */
+
 .movie-body {
   display: flex;
   flex-direction: column;
@@ -1556,7 +1534,7 @@ ol {
   background: linear-gradient(135deg, #172554, #0a1428);
 }
 
-/* Project Card Footer */
+
 .project-meta {
   display: flex;
   align-items: flex-end;
@@ -1705,9 +1683,7 @@ ol {
   transform: translate(2px, -2px);
 }
 
-/* ==========================================================================
-   9. CONTACT SECTION
-   ========================================================================== */
+
 .contact-section {
   position: relative;
   overflow: hidden;
@@ -1851,9 +1827,7 @@ ol {
   text-underline-offset: 4px;
 }
 
-/* ==========================================================================
-   10. FOOTER
-   ========================================================================== */
+
 .site-footer {
   border-top: 1px solid rgba(59, 130, 246, 0.16);
   background: #040812;
@@ -2005,9 +1979,7 @@ ol {
   }
 }
 
-/* ==========================================================================
-   11. PURE CSS :TARGET MODALS (LIGHTBOXES & ARCHITECTURE EXPLORER)
-   ========================================================================== */
+
 .modal-overlay {
   position: fixed;
   inset: 0;
@@ -2281,7 +2253,7 @@ ol {
   margin-right: 6px;
 }
 
-/* Pure CSS Architecture Tabs inside #modal-architecture */
+
 .arch-radio {
   position: absolute;
   opacity: 0;
@@ -2410,7 +2382,7 @@ ol {
   color: #9db2d1;
 }
 
-/* Workflow list */
+
 .workflow-list {
   display: flex;
   flex-direction: column;
@@ -2453,9 +2425,7 @@ ol {
   color: var(--text-secondary);
 }
 
-/* ==========================================================================
-   12. SMOOTH PURE CSS KEYFRAME ANIMATIONS
-   ========================================================================== */
+
 @keyframes fadeSlideUp {
   from {
     opacity: 0;
@@ -2497,7 +2467,7 @@ ol {
   }
 }
 
-/* Respect Reduced Motion Preference */
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
